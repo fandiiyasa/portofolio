@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fandi | Creative Developer</title>
+    <meta name="description" content="Portfolio of Fandi, a Creative Developer specializing in modern web experiences.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="mouse-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">Fandi<span class="dot">.</span></a>
+
+            <div class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-container container">
+                <div class="hero-content fade-in-up">
+                    <span class="subtitle">Hello, I'm</span>
+                    <h1 class="title">Fandi</h1>
+                    <h2 class="role">Creative <span class="highlight">Developer</span></h2>
+                    <p class="description">
+                        I build pixel-perfect, engaging, and accessible digital experiences.
+                        Turning ideas into interactive reality.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            View Work <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="https://wa.me/082243913335" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in-up delay-200">
+                    <div class="abstract-shape shape-1"></div>
+                    <div class="abstract-shape shape-2"></div>
+                    <div class="code-window">
+                        <div class="window-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="window-body">
+                            <code>
+                                <span class="keyword">const</span> <span class="variable">developer</span> = {<br>
+                                &nbsp;&nbsp;name: <span class="string">'Fandi'</span>,<br>
+                                &nbsp;&nbsp;skills: [<span class="string">'HTML'</span>, <span class="string">'CSS'</span>, <span class="string">'JS'</span>],<br>
+                                &nbsp;&nbsp;hardWorker: <span class="boolean">true</span>,<br>
+                                &nbsp;&nbsp;problemSolver: <span class="boolean">true</span><br>
+                                };
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="scroll-text">Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title fade-in">About Me</h2>
+                <div class="about-content">
+                    <div class="about-image fade-in-left">
+                        <div class="profile-image-container">
+                            <img src="assets/WhatsApp%20Image%202026-03-27%20at%2023.15.55.jpeg" alt="Fandi" class="profile-image">
+                        </div>
+                    </div>
+                    <div class="about-text fade-in-right">
+                        <p>
+                            I am a first-year student who is highly enthusiastic about technology. I am passionate about learning and exploring the world of web development, and continuously improving my skills.
+                        </p>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <span class="stat-number">&lt; 1</span>
+                                <span class="stat-label">Year Experience</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number"><i class="fas fa-hourglass-start"></i></span>
+                                <span class="stat-label">Projects Coming Soon</span>
+                            </div>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1MoZEl4Fy5BwEv0HcWwPoOAt2SPQH6n4n/view" target="_blank" rel="noopener noreferrer" class="btn btn-primary download-cv">Download CV <i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title fade-in">My Skills</h2>
+                <div class="skills-container">
+                    <!-- Tech Stack -->
+                    <div class="skills-category fade-in-up">
+                        <h3 class="category-title"><i class="fas fa-code"></i> Tech Stack</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+                            <span class="skill-tag"><i class="fab fa-react"></i> React</span>
+                            <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+                        </div>
+                    </div>
+                    <!-- Tools/Other -->
+                    <div class="skills-category fade-in-up delay-100">
+                        <h3 class="category-title"><i class="fas fa-tools"></i> Tools & Design</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
+                            <span class="skill-tag"><i class="fab fa-figma"></i> Figma</span>
+                            <span class="skill-tag"><i class="fas fa-terminal"></i> Command Line</span>
+                            <span class="skill-tag"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title fade-in">Featured Projects</h2>
+                <div class="coming-soon-container fade-in-up">
+                    <h3 class="coming-soon-title">Coming Soon</h3>
+                    <p class="coming-soon-subtitle">Projects will be available soon</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title fade-in">Get In Touch</h2>
+                <div class="contact-content big-fade-up">
+                    <p class="contact-text">
+                        I'm currently available for freelance work or full-time opportunities.
+                        If you have a project that needs some creative touch, or just want to say hi, feel free to drop
+                        me a message!
+                    </p>
+                    <a href="mailto:hello@example.com" class="btn btn-primary big-btn">
+                        Say Hello <i class="fas fa-paper-plane"></i>
+                    </a>
+
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Fandi. Built with <i class="fas fa-heart"></i> and Code.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
